@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#100d17">
+<title>Un ramo para ti</title>
+<style>
+:root{--pink:#f4b6ce;--ink:#100d17}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%;background:var(--ink)}
+body{min-height:100svh;overflow:hidden;color:#fff;font-family:Georgia,"Times New Roman",serif;
+background:radial-gradient(ellipse at 50% 40%,#342033 0,#191421 43%,#0c0b12 100%)}
+.stage{height:100svh;min-height:590px;max-width:850px;margin:auto;position:relative;display:grid;place-items:center;isolation:isolate}
+.ambient{position:absolute;width:min(90vw,620px);aspect-ratio:1;border-radius:50%;top:10%;left:50%;transform:translateX(-50%);background:#d34c8b;filter:blur(110px);opacity:.13;pointer-events:none}
+h1{position:absolute;z-index:3;top:4%;margin:0;text-align:center;width:100%;font-size:clamp(28px,6vw,46px);font-weight:400;letter-spacing:2px;color:#ffe7f0;text-shadow:0 2px 25px #f18bb455}
+.sub{position:absolute;top:12%;z-index:3;width:100%;text-align:center;font:10px/1.5 Arial,sans-serif;letter-spacing:4px;text-transform:uppercase;color:#d6b9ca}
+svg{position:relative;z-index:2;width:min(100vw,760px);height:min(76vh,700px);overflow:visible;filter:drop-shadow(0 18px 24px #0008)}
+.stem{fill:none;stroke:#477a50;stroke-width:5;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1}
+.leaf{fill:url(#leafGrad);stroke:#82a66d;stroke-width:1.1;opacity:0;transform-box:fill-box;transform-origin:0% 100%;animation:leafOpen .9s cubic-bezier(.2,.8,.2,1) forwards}
+.leaf-vein{fill:none;stroke:#a9c184;stroke-width:1;opacity:.65}
+.flower{opacity:0;transform-box:fill-box;transform-origin:50% 85%;animation:flowerOpen 1.8s cubic-bezier(.16,.85,.2,1.18) forwards}
+.wrap{opacity:0;transform:translateY(30px) scale(.94);transform-origin:50% 100%;animation:wrapOpen 1.5s ease-out 9.2s forwards}
+.twinkle{fill:#ffe7bd;opacity:0;animation:twinkle 2.6s ease-in-out infinite}
+.message{position:absolute;z-index:3;bottom:8%;width:100%;text-align:center;color:#f1d4e1;font-size:clamp(14px,3.6vw,19px);letter-spacing:1px;opacity:0;animation:appear 1.5s ease 10.2s forwards}
+button{position:absolute;z-index:5;bottom:2%;border:1px solid #e8a8c477;border-radius:30px;padding:11px 22px;background:#ffffff0c;color:#ffe6f0;font-size:13px;letter-spacing:1px;backdrop-filter:blur(10px);cursor:pointer}
+button:hover{background:#ffffff18}
+@keyframes leafOpen{0%{opacity:0;transform:scale(.05) rotate(-32deg)}100%{opacity:1;transform:scale(1) rotate(0)}}
+@keyframes flowerOpen{0%{opacity:0;transform:scale(.06) rotate(-22deg);filter:blur(4px)}55%{opacity:1;transform:scale(1.08) rotate(4deg);filter:blur(0)}78%{transform:scale(.97) rotate(-2deg)}100%{opacity:1;transform:scale(1) rotate(0);filter:blur(0)}}
+@keyframes wrapOpen{to{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes twinkle{0%,100%{opacity:0;transform:scale(.3)}50%{opacity:.85;transform:scale(1.2)}}
+@keyframes appear{to{opacity:1}}
+@media(max-height:680px){h1{top:2%}.sub{top:9%}svg{height:70vh}.message{bottom:6%}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-delay:0ms!important}}
+</style>
+</head>
+<body>
+<main class="stage">
+<div class="ambient"></div>
+<h1>Un ramo para ti</h1>
+<div class="sub">flor por flor · con todo mi cariño</div>
+<svg viewBox="0 0 640 690" role="img" aria-label="Ramo animado de rosas, lirios y tulipanes">
+<defs>
+ <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f9d0df"/><stop offset=".42" stop-color="#c985a7"/><stop offset="1" stop-color="#855071"/></linearGradient>
+ <linearGradient id="paperFold" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#ffe8ef"/><stop offset="1" stop-color="#d99ab6"/></linearGradient>
+ <linearGradient id="leafGrad" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8fb879"/><stop offset=".5" stop-color="#42734b"/><stop offset="1" stop-color="#244d38"/></linearGradient>
+ <radialGradient id="roseA" cx="35%" cy="28%"><stop stop-color="#ffd0df"/><stop offset=".38" stop-color="#f58db3"/><stop offset=".78" stop-color="#d9437d"/><stop offset="1" stop-color="#9e285b"/></radialGradient>
+ <radialGradient id="roseB" cx="30%" cy="25%"><stop stop-color="#ffe0e8"/><stop offset=".42" stop-color="#ee80a8"/><stop offset="1" stop-color="#b72d67"/></radialGradient>
+ <linearGradient id="lilyPetal" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#fffafd"/><stop offset=".35" stop-color="#ffd6e5"/><stop offset=".72" stop-color="#f18bb5"/><stop offset="1" stop-color="#bd3e79"/></linearGradient>
+ <linearGradient id="lilyPink" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff1f6"/><stop offset=".5" stop-color="#f5a0c2"/><stop offset="1" stop-color="#d34a83"/></linearGradient>
+ <linearGradient id="tulipPetal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffd6e5"/><stop offset=".4" stop-color="#f18bb2"/><stop offset="1" stop-color="#b82b66"/></linearGradient>
+ <filter id="softShadow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3"/></filter>
+</defs>
+<g id="stems"></g><g id="blooms"></g>
+<g class="wrap">
+ <path d="M112 385 Q320 470 528 385 L438 620 Q320 659 202 620Z" fill="url(#paper)" stroke="#f5c6d9" stroke-width="2"/>
+ <path d="M112 385 Q208 445 320 454 Q432 445 528 385 L493 445 Q320 520 147 445Z" fill="url(#paperFold)" opacity=".8"/>
+ <path d="M112 385 Q165 440 204 620 L164 584Z" fill="#f7c7d9" opacity=".52"/>
+ <path d="M528 385 Q475 440 436 620 L476 584Z" fill="#754365" opacity=".4"/>
+ <path d="M202 620 Q320 647 438 620 L394 659 Q320 678 246 659Z" fill="#9b5d7d"/>
+ <path d="M150 416 Q215 475 320 482 Q425 475 490 416" fill="none" stroke="#ffeaf1" stroke-width="3" opacity=".7"/>
+ <path d="M244 638 Q320 657 396 638" fill="none" stroke="#f9d9e5" stroke-width="2"/>
+ <path d="M260 649 Q320 665 380 649" fill="none" stroke="#f9d9e5" stroke-width="2"/>
+</g>
+<g id="glints"></g>
+</svg>
+<div class="message">Cada flor guarda algo bonito que me haces sentir ♡</div>
+<button id="replay" type="button">Volver a florecer</button>
+</main>
+<script>
+const NS="http://www.w3.org/2000/svg";
+const stems=document.querySelector("#stems"),blooms=document.querySelector("#blooms"),glints=document.querySelector("#glints");
+const plan=[
+ {kind:"lily",x:178,y:202,base:390,delay:250,scale:1.03},
+ {kind:"rose",x:255,y:156,base:414,delay:1150,scale:.92},
+ {kind:"tulip",x:344,y:192,base:400,delay:2050,scale:1.02},
+ {kind:"rose",x:435,y:230,base:390,delay:2950,scale:.9},
+ {kind:"lily",x:105,y:276,base:370,delay:3850,scale:.9},
+ {kind:"tulip",x:220,y:272,base:425,delay:4750,scale:.88},
+ {kind:"rose",x:315,y:246,base:425,delay:5650,scale:1.02},
+ {kind:"lily",x:510,y:288,base:370,delay:6550,scale:.85},
+ {kind:"tulip",x:400,y:300,base:420,delay:7450,scale:.9},
+ {kind:"rose",x:155,y:340,base:420,delay:8350,scale:.78},
+ {kind:"tulip",x:300,y:330,base:445,delay:9250,scale:.8},
+ {kind:"rose",x:470,y:345,base:420,delay:10150,scale:.78}
+];
+function node(tag,attrs,parent){const n=document.createElementNS(NS,tag);Object.entries(attrs).forEach(([k,v])=>n.setAttribute(k,v));parent.appendChild(n);return n}
+function drawStem(f,i){
+ const mid=f.base-(f.base-f.y)*.48, bend=(i%2?1:-1)*(13+(i%3)*5);
+ const p=node("path",{d:`M ${f.x} ${f.y+14} C ${f.x+bend} ${mid} ${f.x-bend} ${f.base-65} ${320+(f.x-320)*.25} ${f.base}`,class:"stem"},stems);
+ const len=p.getTotalLength();p.style.strokeDasharray=len;p.style.strokeDashoffset=len;
+ p.animate([{strokeDashoffset:len},{strokeDashoffset:0}],{duration:1350,delay:f.delay-200,easing:"ease-in-out",fill:"forwards"});
+ [[.62,i%2?1:-1],[.82,i%2?-1:1]].forEach(([t,side],j)=>{
+  const pt=p.getPointAtLength(len*t),x=pt.x,y=pt.y;
+  const leaf=node("g",{class:"leaf",style:`animation-delay:${f.delay+350+j*180}ms`},stems);
+  const d=`M ${x} ${y} C ${x+side*22} ${y-25} ${x+side*52} ${y-29} ${x+side*66} ${y-8} C ${x+side*43} ${y+9} ${x+side*17} ${y+7} ${x} ${y}Z`;
+  node("path",{d},leaf);
+  node("path",{d:`M ${x} ${y} Q ${x+side*30} ${y-9} ${x+side*61} ${y-9}`,class:"leaf-vein"},leaf);
+ });
+}
+function makeRose(g){
+ const layers=[
+  {n:9,rx:19,ry:31,r:17,offset:0,fill:"url(#roseA)"},
+  {n:8,rx:14,ry:24,r:12,offset:20,fill:"url(#roseB)"},
+  {n:6,rx:10,ry:16,r:7,offset:5,fill:"url(#roseA)"},
+  {n:5,rx:7,ry:10,r:3,offset:28,fill:"url(#roseB)"}
+ ];
+ layers.forEach((L,li)=>{
+  for(let i=0;i<L.n;i++){
+   const a=(i/L.n)*Math.PI*2+L.offset*Math.PI/180;
+   const cx=Math.cos(a)*L.r,cy=Math.sin(a)*L.r*.58;
+   const pet=node("path",{d:`M ${cx} ${cy} C ${cx-L.rx*.95} ${cy-L.ry*.5} ${cx-L.rx*.8} ${cy-L.ry*1.2} ${cx} ${cy-L.ry} C ${cx+L.rx*1.05} ${cy-L.ry*.72} ${cx+L.rx*.92} ${cy-L.ry*.1} ${cx} ${cy}Z`,fill:L.fill,stroke:"#ffe4ed66","stroke-width":".9",transform:`rotate(${i*360/L.n+li*13} ${cx} ${cy})`},g);
+   pet.style.filter="drop-shadow(0 1px 1px #7d174455)";
+  }
+ });
+ node("path",{d:"M -8 3 C -9 -8 5 -13 10 -4 C 14 5 2 12 -5 8 C -11 5 -2 -2 4 -3",fill:"none",stroke:"#8e1e50","stroke-width":3,"stroke-linecap":"round"},g);
+ node("circle",{cx:1,cy:1,r:3,fill:"#ffd16e"},g);
+}
+function makeLily(g,pink=false){
+ const grad=pink?"url(#lilyPink)":"url(#lilyPetal)";
+ for(let i=0;i<6;i++){
+  const angle=i*60;
+  const pet=node("path",{d:"M 0 3 C -18 -14 -26 -50 0 -83 C 26 -50 18 -14 0 3Z",fill:grad,stroke:"#fff4fa","stroke-width":"1.1",transform:`rotate(${angle})`},g);
+  node("path",{d:"M 0 -4 Q -3 -37 0 -75",fill:"none",stroke:"#fff8fb99","stroke-width":"1.3",transform:`rotate(${angle})`},g);
+  node("path",{d:"M 0 -8 Q 5 -35 9 -56",fill:"none",stroke:"#c84e80aa","stroke-width":".9",transform:`rotate(${angle})`},g);
+ }
+ node("circle",{cx:0,cy:0,r:8,fill:"#e6b64d"},g);
+ for(let i=0;i<6;i++){
+  const a=i*Math.PI/3;
+  node("path",{d:`M 0 0 Q ${Math.cos(a)*13} ${Math.sin(a)*13-10} ${Math.cos(a)*32} ${Math.sin(a)*32-8}`,fill:"none",stroke:"#d7a14b","stroke-width":"2"},g);
+  node("ellipse",{cx:Math.cos(a)*32,cy:Math.sin(a)*32-8,rx:3.6,ry:2.4,fill:"#9c583e",transform:`rotate(${i*60} ${Math.cos(a)*32} ${Math.sin(a)*32-8})`},g);
+ }
+}
+function makeTulip(g){
+ // Tres pétalos frontales y dos laterales, con nervaduras suaves.
+ const shapes=[
+  "M -3 9 C -31 -4 -43 -39 -24 -72 C -15 -55 -7 -49 0 -48 C 7 -64 13 -70 22 -75 C 42 -38 28 -4 3 9Z",
+  "M -8 5 C -22 -29 -13 -67 0 -83 C 14 -65 22 -29 8 5Z",
+  "M 2 8 C 30 -7 43 -40 24 -72 C 15 -54 7 -49 0 -48 C -7 -63 -13 -70 -22 -75 C -41 -38 -27 -4 -2 8Z"
+ ];
+ shapes.forEach((d,i)=>node("path",{d,fill:i===1?"#f8a2bf":"url(#tulipPetal)",stroke:"#ffd9e6","stroke-width":"1.2"},g));
+ [-17,0,17].forEach((x)=>node("path",{d:`M ${x} -3 Q ${x*.55} -34 ${x*.3} -69`,fill:"none",stroke:"#ffeaf1aa","stroke-width":"1.2"},g));
+ node("path",{d:"M -8 8 Q 0 13 8 8",fill:"none",stroke:"#a72b61","stroke-width":"1.4"},g);
+}
+function flower(f){
+ const g=node("g",{class:"flower",transform:`translate(${f.x} ${f.y}) scale(${f.scale})`,style:`animation-delay:${f.delay+1050}ms`},blooms);
+ if(f.kind==="rose")makeRose(g);
+ if(f.kind==="lily")makeLily(g,f.x%2===0);
+ if(f.kind==="tulip")makeTulip(g);
+ drawStem(f,plan.indexOf(f));
+}
+function replay(){
+ stems.replaceChildren();blooms.replaceChildren();glints.replaceChildren();
+ document.querySelector(".wrap").style.animation="none";
+ document.querySelector(".message").style.animation="none";
+ void document.querySelector(".wrap").offsetWidth;
+ document.querySelector(".wrap").style.animation="";
+ document.querySelector(".message").style.animation="";
+ plan.forEach(flower);
+ for(let i=0;i<22;i++){
+  const x=75+(i*83)%490,y=105+(i*59)%340;
+  node("circle",{cx:x,cy:y,r:1.8+(i%3)*.7,class:"twinkle",style:`animation-delay:${(i%8)*.32}s`},glints);
+ }
+}
+document.querySelector("#replay").addEventListener("click",replay);
+replay();
+</script>
+</body>
+</html>
